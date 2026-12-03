@@ -1,0 +1,882 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "uND_8Fsy4uo",
+    "videoUrl": "https://www.youtube.com/watch?v=uND_8Fsy4uo",
+    "title": "Craziest Sleeper PC at WHALE LAN",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-12-02T18:04:16Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": false,
+    "brandCandidates": [
+      "Threatlocker"
+    ],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "explicit_sponsor_phrase"
+    ],
+    "topTextSignal": "explicit_sponsor_phrase",
+    "brandEvidence": [
+      {
+        "candidateBrand": "Threatlocker",
+        "relationshipLabel": "described_as_sponsor",
+        "evidenceType": "explicit_sponsor_phrase",
+        "descriptionExcerpt": "Thanks Threatlocker for sponsoring WHALE LAN",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 119949,
+    "likeCount": 3227,
+    "commentCount": 50,
+    "durationSeconds": 46,
+    "thumbnailUrl": "https://i.ytimg.com/vi/uND_8Fsy4uo/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "9Kz-qwby4Ew",
+    "videoUrl": "https://www.youtube.com/watch?v=9Kz-qwby4Ew",
+    "title": "Why NO ONE Will Sell You the Best Thermal Paste",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-12-02T17:27:48Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": false,
+    "brandCandidates": [
+      "Boston Materials"
+    ],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "explicit_sponsor_phrase",
+      "affiliate_only"
+    ],
+    "topTextSignal": "explicit_sponsor_phrase",
+    "brandEvidence": [
+      {
+        "candidateBrand": "Boston Materials",
+        "relationshipLabel": "described_as_sponsor",
+        "evidenceType": "explicit_sponsor_phrase",
+        "descriptionExcerpt": "Thanks to Boston Materials for sponsoring this video! Head to https://lmg.gg/Boston-Materials to lear…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      },
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…e links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb L…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 870442,
+    "likeCount": 14694,
+    "commentCount": 659,
+    "durationSeconds": 1002,
+    "thumbnailUrl": "https://i.ytimg.com/vi/9Kz-qwby4Ew/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "XL8BtBxD1IQ",
+    "videoUrl": "https://www.youtube.com/watch?v=XL8BtBxD1IQ",
+    "title": "The Worst Launch I’ve Ever Seen - Googlebook",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-12-01T17:42:49Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_paid",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…plans when you go to http://joindeleteme.com/LTT20 and use promo code LTT20 at checkout. DeleteMe International Plans: https://i…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 1686984,
+    "likeCount": 22144,
+    "commentCount": 1446,
+    "durationSeconds": 674,
+    "thumbnailUrl": "https://i.ytimg.com/vi/XL8BtBxD1IQ/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "NPi0g-wbovo",
+    "videoUrl": "https://www.youtube.com/watch?v=NPi0g-wbovo",
+    "title": "Ep. 36 - Unexpected Tech Tip...",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-30T22:54:54Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 225565,
+    "likeCount": 5040,
+    "commentCount": 110,
+    "durationSeconds": 32,
+    "thumbnailUrl": "https://i.ytimg.com/vi/NPi0g-wbovo/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "EA68LdZFr7w",
+    "videoUrl": "https://www.youtube.com/watch?v=EA68LdZFr7w",
+    "title": "8 PC Upgrades That Are Still Cheap",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-30T18:33:03Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only",
+      "brand_mention_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…on the video: PC Cases - Corsair FRAME 4000D RS: https://geni.us/2yIrzwd - HYTE X50: https://geni.us/nfKABM Keyboards and Mi…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      },
+      {
+        "candidateBrand": "Corsair",
+        "relationshipLabel": "mentioned_only",
+        "evidenceType": "brand_mention_only",
+        "descriptionExcerpt": "…till-do/ Check out the upgrades on the video: PC Cases - Corsair FRAME 4000D RS: https://geni.us/2yIrzwd - HYTE X50: https:/…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [
+      {
+        "brand": "Corsair",
+        "matchedText": "Corsair",
+        "sourceField": "snippet.description",
+        "describedAsSponsor": false
+      }
+    ],
+    "viewCount": 800418,
+    "likeCount": 13283,
+    "commentCount": 732,
+    "durationSeconds": 1042,
+    "thumbnailUrl": "https://i.ytimg.com/vi/EA68LdZFr7w/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "X4SM1p6D83Y",
+    "videoUrl": "https://www.youtube.com/watch?v=X4SM1p6D83Y",
+    "title": "Creators Give Tech Hot Takes",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-29T18:29:45Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 555859,
+    "likeCount": 17197,
+    "commentCount": 404,
+    "durationSeconds": 39,
+    "thumbnailUrl": "https://i.ytimg.com/vi/X4SM1p6D83Y/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "IIDlBDBn4Bw",
+    "videoUrl": "https://www.youtube.com/watch?v=IIDlBDBn4Bw",
+    "title": "I am One Failure Away From Data Loss",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-29T17:00:06Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_paid",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": false,
+    "brandCandidates": [
+      "UGREEN"
+    ],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "explicit_sponsor_phrase",
+      "affiliate_only"
+    ],
+    "topTextSignal": "explicit_sponsor_phrase",
+    "brandEvidence": [
+      {
+        "candidateBrand": "UGREEN",
+        "relationshipLabel": "described_as_sponsor",
+        "evidenceType": "explicit_sponsor_phrase",
+        "descriptionExcerpt": "Thanks to UGREEN for sponsoring this video! Check out their NAS DXP4800 GT and more below:…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      },
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…/2Jz1Pj UGREEN NAS DXP4800GT(28% OFF, 11/19-11/30) https://amzn.to/4joQPbR UGREEN NAS Series(Up to 28% OFF, 11/19-11/30) https…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [
+      {
+        "brand": "UGREEN",
+        "matchedText": "UGREEN",
+        "sourceField": "snippet.description",
+        "describedAsSponsor": true
+      }
+    ],
+    "viewCount": 1151005,
+    "likeCount": 17089,
+    "commentCount": 934,
+    "durationSeconds": 1364,
+    "thumbnailUrl": "https://i.ytimg.com/vi/IIDlBDBn4Bw/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "vOTsLo-nT5I",
+    "videoUrl": "https://www.youtube.com/watch?v=vOTsLo-nT5I",
+    "title": "The $40 GTA 6 Gaming Setup is MUCH Better Than You'd Think",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-28T16:45:41Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_paid",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…e links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb L…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 1590881,
+    "likeCount": 18394,
+    "commentCount": 1569,
+    "durationSeconds": 1126,
+    "thumbnailUrl": "https://i.ytimg.com/vi/vOTsLo-nT5I/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "NOgK5Hs_NGs",
+    "videoUrl": "https://www.youtube.com/watch?v=NOgK5Hs_NGs",
+    "title": "My Investment is on SALE",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-28T03:42:09Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 497448,
+    "likeCount": 13189,
+    "commentCount": 399,
+    "durationSeconds": 103,
+    "thumbnailUrl": "https://i.ytimg.com/vi/NOgK5Hs_NGs/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "dei21VQ_NuU",
+    "videoUrl": "https://www.youtube.com/watch?v=dei21VQ_NuU",
+    "title": "You Were Right About my Braces",
+    "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "channelTitle": "Linus Tech Tips",
+    "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+    "publishedAt": "2026-11-27T18:06:34Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_paid",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…e links may provide some compensation to Linus Media Group. Affiliate links powered in part by https://affilimate.com/?aid=ghz1izbpb L…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 1708835,
+    "likeCount": 25135,
+    "commentCount": 1849,
+    "durationSeconds": 910,
+    "thumbnailUrl": "https://i.ytimg.com/vi/dei21VQ_NuU/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCXuqSBlHAE6Xw-yeJA0Tunw"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "0PFOp-3L1mE",
+    "videoUrl": "https://www.youtube.com/watch?v=0PFOp-3L1mE",
+    "title": "YouTube Recap 2026 #YouTubePartner",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-12-01T15:13:28Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_paid",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 490371,
+    "likeCount": 15042,
+    "commentCount": 505,
+    "durationSeconds": 45,
+    "thumbnailUrl": "https://i.ytimg.com/vi/0PFOp-3L1mE/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "ZvqYNSnsIDY",
+    "videoUrl": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+    "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-27T18:06:02Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…it.ly/4zKj89d Set up your own network with Unifi at https://geni.us/Z7nULc Best Buy won’t be beat with home appliances. Check ou…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 4782872,
+    "likeCount": 118145,
+    "commentCount": 10158,
+    "durationSeconds": 1822,
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZvqYNSnsIDY/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "-Cd_JmKG1SM",
+    "videoUrl": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+    "title": "I've Been Keeping This A Secret",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-25T18:32:40Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 4472991,
+    "likeCount": 104112,
+    "commentCount": 5356,
+    "durationSeconds": 1051,
+    "thumbnailUrl": "https://i.ytimg.com/vi/-Cd_JmKG1SM/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "cc5C8hRblBY",
+    "videoUrl": "https://www.youtube.com/watch?v=cc5C8hRblBY",
+    "title": "I'm Starting Over",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-23T21:10:51Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 6106852,
+    "likeCount": 138768,
+    "commentCount": 4528,
+    "durationSeconds": 1296,
+    "thumbnailUrl": "https://i.ytimg.com/vi/cc5C8hRblBY/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "KTDJiVpSDTI",
+    "videoUrl": "https://www.youtube.com/watch?v=KTDJiVpSDTI",
+    "title": "Can You Trust MKBHD?",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-17T18:39:57Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 4093587,
+    "likeCount": 95122,
+    "commentCount": 6689,
+    "durationSeconds": 859,
+    "thumbnailUrl": "https://i.ytimg.com/vi/KTDJiVpSDTI/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "hdMszZ2ah5Q",
+    "videoUrl": "https://www.youtube.com/watch?v=hdMszZ2ah5Q",
+    "title": "Macbook PROLED Review: It's Not About That",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-11T18:43:56Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 6959644,
+    "likeCount": 80029,
+    "commentCount": 4216,
+    "durationSeconds": 914,
+    "thumbnailUrl": "https://i.ytimg.com/vi/hdMszZ2ah5Q/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "_x58r9TBois",
+    "videoUrl": "https://www.youtube.com/watch?v=_x58r9TBois",
+    "title": "Meta VR Glasses: What Vision Pro 2 COULD Have Been!",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-06T21:29:30Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "affiliate_only"
+    ],
+    "topTextSignal": "affiliate_only",
+    "brandEvidence": [
+      {
+        "candidateBrand": null,
+        "relationshipLabel": "affiliate_or_promo_code",
+        "evidenceType": "affiliate_only",
+        "descriptionExcerpt": "…shop.MKBHD.com Intro Track: Paperboys: All About - https://geni.us/R93EQ Playlist of MKBHD Intro music: https://goo.gl/B3AWV5…",
+        "sourceField": "snippet.description",
+        "observedAt": "2026-12-03T04:56:33.051Z",
+        "humanReviewRecommended": true
+      }
+    ],
+    "matchedBrands": [],
+    "viewCount": 8377361,
+    "likeCount": 70945,
+    "commentCount": 4093,
+    "durationSeconds": 481,
+    "thumbnailUrl": "https://i.ytimg.com/vi/_x58r9TBois/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "g6Die8gVFn0",
+    "videoUrl": "https://www.youtube.com/watch?v=g6Die8gVFn0",
+    "title": "OLED iPad Mini is The Most Apple Product They've Ever Appled",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-11-03T14:01:31Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 12801224,
+    "likeCount": 127771,
+    "commentCount": 10023,
+    "durationSeconds": 780,
+    "thumbnailUrl": "https://i.ytimg.com/vi/g6Die8gVFn0/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "2reQut8WNGc",
+    "videoUrl": "https://www.youtube.com/watch?v=2reQut8WNGc",
+    "title": "Macbook PROLED XDR Impressions: They Said They Wouldn't!",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-10-29T02:50:34Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 12613725,
+    "likeCount": 144787,
+    "commentCount": 11797,
+    "durationSeconds": 654,
+    "thumbnailUrl": "https://i.ytimg.com/vi/2reQut8WNGc/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "videoId": "ai1gIWacf0I",
+    "videoUrl": "https://www.youtube.com/watch?v=ai1gIWacf0I",
+    "title": "This can SEE Sound!",
+    "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+    "channelTitle": "Marques Brownlee",
+    "channelUrl": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+    "publishedAt": "2026-10-27T20:14:55Z",
+    "checkedAt": "2026-12-03T04:56:33.051Z",
+    "youtubeDeclaration": "declared_no",
+    "youtubeDeclarationSource": "videos.list/paidProductPlacementDetails.hasPaidProductPlacement",
+    "brandUnknown": true,
+    "brandCandidates": [],
+    "textEvidenceStatus": "analysed",
+    "textSignals": [
+      "none"
+    ],
+    "topTextSignal": "none",
+    "brandEvidence": [],
+    "matchedBrands": [],
+    "viewCount": 2825699,
+    "likeCount": 78917,
+    "commentCount": 1622,
+    "durationSeconds": 91,
+    "thumbnailUrl": "https://i.ytimg.com/vi/ai1gIWacf0I/maxresdefault.jpg",
+    "discoverySources": [
+      "channel:UCBJycsmduvYEL83R_U4JriQ"
+    ],
+    "dataCompleteness": {
+      "videoFound": true,
+      "placementFieldPresent": true,
+      "descriptionPresent": true
+    },
+    "attribution": "Video metadata and the paid-promotion declaration come from the YouTube Data API. Text signals and brand evidence are Coregent analysis of the public description, not YouTube data, and do not prove a paid agreement.",
+    "synthetic": false
+  }
+]
